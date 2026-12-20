@@ -4,6 +4,8 @@ dist/
 build/
 out/
 coverage/
+.vitepress/cache/
+.vitepress/dist/
 *.log
 .DS_Store
 .env
