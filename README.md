@@ -50,4 +50,4 @@ A concept is marked `[x]` in [PROGRESS.md](./PROGRESS.md) only after:
 ## Current Status
 
 - **Completed:** 0 / 180
-- **In Progress:** [1.1 CSR vs SSR](./notes/01-rendering/01-csr-vs-ssr.md) ([Lab](./labs/01-rendering/01-csr-vs-ssr/README.md))
+- **In Progress:** [1.2 Static Site Generation (SSG)](./notes/01-rendering/02-static-site-generation.md) ([Lab](./labs/01-rendering/02-static-site-generation/README.md))

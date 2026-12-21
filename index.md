@@ -7,8 +7,8 @@ hero:
   tagline: 9 sections × 20 concepts — Senior SWE interview notes, architecture diagrams, fintech/banking patterns, and runnable labs.
   actions:
     - theme: brand
-      text: Start Reading · 1.1 CSR vs SSR
-      link: /notes/01-rendering/01-csr-vs-ssr
+      text: Latest · 1.2 SSG
+      link: /notes/01-rendering/02-static-site-generation
     - theme: alt
       text: 180-Concept Tracker
       link: /PROGRESS
@@ -34,4 +34,4 @@ features:
 | **Total Sections** | 9 (Rendering, Performance, State Management, Networking, Architecture, Caching, Security, Accessibility, Observability) |
 | **Total Concepts** | 180 |
 | **Completed** | 0 / 180 |
-| **Active Lesson** | [1.1 CSR vs SSR](/notes/01-rendering/01-csr-vs-ssr) |
+| **Active Lesson** | [1.2 Static Site Generation (SSG)](/notes/01-rendering/02-static-site-generation) |

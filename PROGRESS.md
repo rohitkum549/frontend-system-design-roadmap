@@ -13,14 +13,14 @@
 | 9 | Observability | 0 | 20 | Pending |
 | **Total** | **All Sections** | **0** | **180** | **0 / 9** |
 
-> **Current Topic:** `1. Rendering → 1. CSR vs SSR` (In Progress — notes & lab ready, awaiting interview check)
+> **Current Topic:** `1. Rendering → 2. Static Site Generation (SSG)` (1.1 CSR vs SSR remains unchecked until its 3-question check is completed)
 
 ---
 
 ## 1. Rendering
 
 - [ ] 1. CSR vs SSR — [Notes](./notes/01-rendering/01-csr-vs-ssr.md) | [Lab](./labs/01-rendering/01-csr-vs-ssr/README.md)
-- [ ] 2. Static Site Generation (SSG)
+- [ ] 2. Static Site Generation (SSG) — [Notes](./notes/01-rendering/02-static-site-generation.md) | [Lab](./labs/01-rendering/02-static-site-generation/README.md)
 - [ ] 3. Incremental Static Regeneration (ISR)
 - [ ] 4. Streaming SSR
 - [ ] 5. Hydration
